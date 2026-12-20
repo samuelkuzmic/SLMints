@@ -1,0 +1,17 @@
+h2 {
+  text-decoration-line: underline;
+  text-decoration-style: double;
+  text-decoration-color: red;
+}
+
+p2 {
+    font-size: larger;
+}
+
+p4 {
+  font-size: 20px;
+}
+
+img {
+  border: 1px solid black;
+}
